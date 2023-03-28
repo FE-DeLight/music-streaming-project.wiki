@@ -38,16 +38,16 @@ https://kir93.tistory.com/entry/React-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%83%81%ED%8
 
 # React-query
 서버의 값을 클라이언트에 가져오거나, 캐싱, 값 업데이트, 에러핸들링 등 비동기 과정을 더욱 편하게 하기 위해 사용한다.
-서버로 부터 값을 가져오거나 업데이트 하는 로직을 store 내부에 개발하는 경우가 많은데, 그렇다보니 store는 클라이언트 state를 유지해야하는데 어느 순간부터 store에 클라이언트 데이터와 서버 데이터가 공존 하게 됩니다. 그리고 그 데이터가 서로 상호작용하면서 서버 데이터도 클라이언트 데이터도 아닌 끔찍한 혼종이 탄생하게 됩니다. 그래서 react-query를 사용함으로 서버, 클라이언트 데이터를 분리합니다
+서버로 부터 값을 가져오거나 업데이트 하는 로직을 store 내부에 개발하는 경우가 많다 보니 어느 순간부터 store에 클라이언트 데이터와 서버 데이터가 공존 하게 된다. 그 데이터가 서로 상호작용하면서 서버 데이터도 클라이언트 데이터도 아닌 끔찍한 혼종이 탄생하게 된다. 그래서 react-query를 사용함으로 서버, 클라이언트 데이터를 분리하는 것이다.
 
 ## 장점
 - 캐싱
-- get을 한 데이터에 대해 update를 하면 자동으로 get을 다시 수행한다. (예를 들면 게시판의 글을 가져왔을 때 게시판의 글을 생성하면 게시판 글을 get하는 api를 자동으로 실행 )
+- get을 한 데이터에 대해 update를 하면 자동으로 get을 다시 수행한다. (예를 들면 게시판의 글을 가져왔을 때 게시판의 글을 생성하면 게시판 글을 get하는 api를 자동으로 실행)
 - 데이터가 오래 되었다고 판단되면 다시 get (invalidateQueries)
 - 동일 데이터 여러번 요청하면 한번만 요청한다. (옵션에 따라 중복 호출 허용 시간 조절 가능)
 - 무한 스크롤 ([Infinite Queries (opens new window)](https://react-query.tanstack.com/guides/infinite-queries))
 - 비동기 과정을 선언적으로 관리할 수 있다.
-- react hook과 사용하는 구조가 비슷하다
+- react hook과 사용하는 구조가 비슷하다.
 
 참고
 https://kyounghwan01.github.io/blog/React/react-query/basic/#react-query-%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%B7
