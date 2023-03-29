@@ -8,6 +8,9 @@
 ## 비동기 작업에 관련된 미들웨어 라이브러리
 [redux-thunk](https://github.com/reduxjs/redux-thunk), [redux-saga](https://github.com/redux-saga/redux-saga), [redux-observable](https://redux-observable.js.org/), [redux-promise-middleware](https://www.npmjs.com/package/redux-promise-middleware)
 
+## Redux Reference
+- [벨로퍼트 블로그](https://react.vlpt.us/redux/)
+
 # [recoil](https://velog.io/@fltxld3/Redux-%EC%99%80-Recoil-%EB%B9%84%EA%B5%90)
 context API 기반으로 구현된 함수형 컴포넌트에서만 사용 가능한 페이스북에서 만든 라이브러이이다. Recoil은 방향그래프를 정의하고 리액트 트리에 붙이는데, 이 그래프의 뿌리(atom)으로부터 순수함수(selector)를 거쳐 컴포넌트로 흐른다. 동시성모드(Concurrent Mode)등 여러 React기능들과 호환가능하다. 상태정의는 증분 및 분산되어 code splitting이 가능하다. js로 작성되어 있다는 단점이 있다.
 - Atoms: Recoil에서 상태의 단위를 의미한다. 업데이트, 구독이 가능하다. atom이 업데이트되면 각각의 구독된 컴포넌트는 새로운 값을 반영해서 리렌더링된다. Atoms에는 고유한 키가 필요하고, 이 키는 전역적으로 고유해야 한다.
