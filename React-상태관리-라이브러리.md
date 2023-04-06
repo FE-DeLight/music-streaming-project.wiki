@@ -6,6 +6,18 @@
 - Reducer: 변화를 일으키는 함수. Action의 결과로 state를 어떤식으로 바꿀지 구체적으로 정의하는 부분. Reducer에 전달한 후 Reducer가 Store의 상태를 업데이트 한다.
 
 ## 비동기 작업에 관련된 미들웨어 라이브러리
+### redux-thunk [참고](https://react.vlpt.us/redux-middleware/04-redux-thunk.html)
+redux-thunk는 리덕스에서 비동기 작업을 처리 할 때 가장 많이 사용하는 미들웨어입니다. 이 미들웨어를 사용하면 액션 객체가 아닌 함수를 디스패치 할 수 있습니다.
+
+### redux-saga [참고](https://react.vlpt.us/redux-middleware/10-redux-saga.html)
+redux-saga의 경우엔, 액션을 모니터링하고 있다가, 특정 액션이 발생하면 이에 따라 특정 작업을 하는 방식으로 사용합니다. 여기서 특정 작업이란, 특장 자바스크립트를 실행하는 것 일수도 있고, 다른 액션을 디스패치 하는 것 일수도 있고, 현재 상태를 불러오는 것 일수도 있습니다. redux-saga는 redux-thunk로 못하는 다양한 작업들을 처리 할 수 있습니다. 예를 들자면
+- 비동기 작업을 할 때 기존 요청을 취소 처리 할 수 있습니다
+- 특정 액션이 발생했을 때 이에 따라 다른 액션이 디스패치되게끔 하거나, 자바스크립트 코드를 실행 할 수 있습니다.
+- 웹소켓을 사용하는 경우 Channel 이라는 기능을 사용하여 더욱 효율적으로 코드를 관리 할 수 있습니다 [(참고)](https://medium.com/@pierremaoui/using-websockets-with-redux-sagas-a2bf26467cab)
+- API 요청이 실패했을 때 재요청하는 작업을 할 수 있습니다.
+
+### redux-observable
+### redux-promise
 [redux-thunk](https://github.com/reduxjs/redux-thunk), [redux-saga](https://github.com/redux-saga/redux-saga), [redux-observable](https://redux-observable.js.org/), [redux-promise-middleware](https://www.npmjs.com/package/redux-promise-middleware)
 
 ## Redux Reference
